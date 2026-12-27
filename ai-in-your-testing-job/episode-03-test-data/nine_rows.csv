@@ -1,0 +1,10 @@
+﻿customer,basket,items,delivery
+New,"Exactly 1,000",Regular only,100
+New,"Below 1,000",With sale items,Free
+New,"Above 1,000",With sale items,100
+Used the code before,"Above 1,000",Regular only,Free
+Used the code before,"Exactly 1,000",With sale items,100
+Used the code before,"Below 1,000",Regular only,100
+Not signed in,"Below 1,000",Regular only,100
+Not signed in,"Exactly 1,000",Regular only,Free
+Not signed in,"Above 1,000",With sale items,Free

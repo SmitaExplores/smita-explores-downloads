@@ -1,0 +1,25 @@
+﻿id,rule,title,regular_items,sale_items,delivery,code_accepted,expected_total,expected_message
+TC01,R1,"₹2,000 of items, code applied",2000,0,100,Y,1900.0,The code is accepted
+TC02,R1,"₹2,000 of items, free delivery",2000,0,0,Y,1800.0,The code is accepted
+TC03,R1,"Discount with paise, items ₹1,005",1005,0,100,Y,1004.5,The code is accepted
+TC04,R1,"₹3,000 of items, code applied",3000,0,100,Y,2800.0,The code is accepted
+TC10,R2,"Items ₹999, just below the minimum",999,0,100,N,1099,"The code is refused, with a message about the minimum"
+TC11,R2,"Items ₹1,000, exactly the minimum",1000,0,100,Y,1000.0,The code is accepted
+TC12,R2,"Items ₹1,001, just above the minimum",1001,0,100,Y,1000.9,The code is accepted
+TC13,R2,"Items ₹950, but ₹1,050 with delivery",950,0,100,N,1050,"The code is refused, with a message about the minimum"
+TC16,R3,"31 January, 11:59 pm, India time",2000,0,100,Y,1900.0,The code is accepted
+TC17,R3,"1 February, 12:00 am, India time",2000,0,100,N,2100,"The code is refused, with a message that it has ended"
+TC18,R3,"31 January, 11:59 pm in India, phone set to London time",2000,0,100,Y,1900.0,The code is accepted
+TC21,R6,Enter a second code after SAVE10,2000,0,100,Y,1900.0,The second code is refused. SAVE10 stays
+TC22,R6,Enter SAVE10 again in the same order,2000,0,100,Y,1900.0,The second try is refused. The discount is taken once
+TC23,R8,Wrong code: SAVE99,2000,0,100,N,2100,An error message is shown. No discount
+TC24,R8,"Empty box, then Apply",2000,0,100,N,2100,An error message is shown. No discount
+TC25,R8,Part of the code: SAVE1,2000,0,100,N,2100,An error message is shown. No discount
+TC26,R8,Space inside the code: SAVE 10,2000,0,100,N,2100,An error message is shown. No discount
+TC27,R8,200 letters in the code box,2000,0,100,N,2100,An error message is shown. No discount
+TC31,R4,"Basket ₹1,050 with the code, then remove a ₹200 item",850,0,100,N,950,"The code is removed, and the shopper is told why"
+TC32,R4,"Basket ₹1,250 with the code, then remove a ₹200 item",1050,0,100,Y,1045.0,"The code stays, and the discount is worked out again"
+TC33,R5,"Same customer, second order",2000,0,100,N,2100,"The code is refused, with a message that it was already used"
+TC34,R5,Not signed in,2000,0,100,N,2100,"The code is refused, and the shopper is asked to sign in"
+TC35,R7,"₹1,200 of regular items and ₹500 of sale items",1200,500,100,Y,1680.0,10% off the regular items only
+TC36,R7,"Only sale items, ₹1,500",0,1500,100,N,1600,No discount

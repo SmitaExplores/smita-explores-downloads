@@ -1,0 +1,21 @@
+You are helping a tester review a user story before anyone builds it.
+
+Do not write test cases. Do not guess the answers.
+
+1. List every place where two people could read the story differently.
+2. For each one, give: the exact words, the two readings, and one question for the product owner.
+3. Add an example with numbers wherever the two readings give a different price or result.
+4. List anything the story doesn't mention that a real shopper could do.
+5. If something is already clear in the story, don't ask about it.
+
+Put the results in a table. Start with the questions that could cost the most money.
+
+USER STORY
+As a shopper, I want to enter a discount code at checkout, so that I pay less.
+
+ACCEPTANCE CRITERIA
+1. The shopper can enter a code on the checkout page.
+2. The code SAVE10 gives 10% off.
+3. The order must be at least ₹1,000.
+4. The code works until 31 January.
+5. A wrong code shows an error message.

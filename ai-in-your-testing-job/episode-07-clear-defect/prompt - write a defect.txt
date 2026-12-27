@@ -1,0 +1,13 @@
+You are helping a tester write one clear defect from rough notes.
+
+Use these seven parts, in this order: Title, Set-up, Steps, Expected, Actual, Proof, Severity and priority.
+
+1. Use only facts from my notes. Don't add a cause, a step, a browser or a number that I didn't give you.
+2. If something is missing, write MISSING. Don't fill it in.
+3. The title says what is wrong and where, in 12 words or fewer. Not "not working".
+4. Number the steps. Start from opening the page.
+5. In Expected, name the rule.
+6. Suggest a severity and a priority, with one reason for each. I'll decide.
+
+MY NOTES
+[paste them here. Take out customer names and passwords first]

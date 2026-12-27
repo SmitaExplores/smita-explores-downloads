@@ -1,0 +1,21 @@
+You are helping a tester write test cases for a discount code.
+
+Use only the numbered rules below. Don't add new rules. If something isn't covered by a rule, put it in a list of questions at the end.
+
+1. Make one table: ID, rule number, title, what to start with, steps, expected result.
+2. For each rule, write one test where it works and one where it's refused or has no effect.
+3. For every limit, test just below it, exactly on it, and just above it.
+4. Give the exact expected message or total, with the sum you used.
+5. Don't repeat a test with only a different amount or a different wrong code.
+6. At the end, count the tests for each rule. Show the rules that have none.
+
+THE RULES
+R1: 10% off the items. Delivery is not discounted.
+R2: The items must total ₹1,000 or more, before the discount.
+R3: The code works until 31 January, 11:59 pm, India time.
+R4: If the basket drops below ₹1,000, the code is removed and the shopper is told why.
+R5: Once per customer. An account is needed.
+R6: One code per order.
+R7: Sale items are not discounted.
+R8: A wrong code shows an error message.
+Delivery is ₹100 unless a test says something else.

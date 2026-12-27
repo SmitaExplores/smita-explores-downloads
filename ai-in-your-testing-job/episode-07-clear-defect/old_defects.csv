@@ -1,0 +1,6 @@
+﻿id,title
+D-101,Sale items get the SAVE10 discount
+D-102,SAVE10 can be used twice by the same customer
+D-103,Checkout page is slow on mobile
+D-104,Delivery charge is missing on the order email
+D-105,Search does not find names with an apostrophe

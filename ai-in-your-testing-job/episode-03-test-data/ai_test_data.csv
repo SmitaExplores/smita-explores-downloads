@@ -1,0 +1,11 @@
+﻿test_id,customer,email,regular_items,sale_items,delivery,discount,total,order_date,used_for
+D01,Test Customer 01,customer01@example.com,2000,0,100,200,1900,2027-01-10,normal order
+D02,Test Customer 02,customer02@example.com,2000,0,100,200,1800,2027-01-11,normal order
+D03,Test Customer 03,customer03@example.com,999,0,100,0,1099,2027-01-12,just below the minimum
+D04,Test Customer 04,customer04@example.com,1001,0,100,100.1,1000.9,2027-01-12,just above the minimum
+D05,Test Customer 05,testcustomer05@shopmail.example,1500,0,100,150,1450,2027-01-13,normal order
+D06,Test Customer 03,customer03@example.com,3000,0,0,300,2700,2027-01-14,free delivery
+D07,Test Customer 07,customer07@example.com,2000,0,100,0,2100,2027-02-30,after the end date
+D08,Aoife O'Brien,customer08@example.com,2000,0,100,200,1900,2027-01-15,apostrophe in the name
+D09,नेहा,customer09@example.com,2000,500,100,200,2400,2027-01-16,"Hindi name, sale item"
+D10,Test Customer 10,customer10@example.com,1200,0,100,120,1180,2027-01-17,normal order

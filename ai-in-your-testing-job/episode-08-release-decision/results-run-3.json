@@ -1,0 +1,122 @@
+[
+ {
+  "id": "TC01",
+  "title": "R1 items 2,000",
+  "status": "passed"
+ },
+ {
+  "id": "TC02",
+  "title": "R1 free delivery",
+  "status": "passed"
+ },
+ {
+  "id": "TC03",
+  "title": "R1 discount with paise",
+  "status": "passed"
+ },
+ {
+  "id": "TC04",
+  "title": "R1 items 3,000",
+  "status": "passed"
+ },
+ {
+  "id": "TC10",
+  "title": "R2 items 999",
+  "status": "passed"
+ },
+ {
+  "id": "TC11",
+  "title": "R2 items exactly 1,000",
+  "status": "failed"
+ },
+ {
+  "id": "TC12",
+  "title": "R2 items 1,001",
+  "status": "passed"
+ },
+ {
+  "id": "TC13",
+  "title": "R2 delivery does not count",
+  "status": "passed"
+ },
+ {
+  "id": "TC16",
+  "title": "R3 last minute, India time",
+  "status": "passed"
+ },
+ {
+  "id": "TC17",
+  "title": "R3 one minute later",
+  "status": "passed"
+ },
+ {
+  "id": "TC18",
+  "title": "R3 last minute in India, phone on London time",
+  "status": "passed"
+ },
+ {
+  "id": "TC21",
+  "title": "R6 a second code is refused",
+  "status": "passed"
+ },
+ {
+  "id": "TC22",
+  "title": "R6 SAVE10 twice in one order",
+  "status": "passed"
+ },
+ {
+  "id": "TC23",
+  "title": "R8 wrong code",
+  "status": "passed"
+ },
+ {
+  "id": "TC24",
+  "title": "R8 empty box",
+  "status": "passed"
+ },
+ {
+  "id": "TC25",
+  "title": "R8 part of the code",
+  "status": "passed"
+ },
+ {
+  "id": "TC26",
+  "title": "R8 space inside the code",
+  "status": "passed"
+ },
+ {
+  "id": "TC27",
+  "title": "R8 200 letters",
+  "status": "passed"
+ },
+ {
+  "id": "TC31",
+  "title": "R4 basket drops below the minimum",
+  "status": "passed"
+ },
+ {
+  "id": "TC32",
+  "title": "R4 basket stays above the minimum",
+  "status": "passed"
+ },
+ {
+  "id": "TC33",
+  "title": "R5 same customer, second order",
+  "status": "passed"
+ },
+ {
+  "id": "TC34",
+  "title": "R5 not signed in",
+  "status": "passed"
+ },
+ {
+  "id": "TC35",
+  "title": "R7 regular and sale items",
+  "status": "passed"
+ },
+ {
+  "id": "TC36",
+  "title": "R7 sale items only",
+  "status": "passed"
+ }
+]

@@ -1,0 +1,16 @@
+You are helping a tester write a one-page test summary for a manager who has two minutes.
+
+Use only the results I paste below. Don't add any numbers or claims.
+
+Six parts, in this order:
+1. What we tested, and which version.
+2. Planned, run, passed and failed, with the pass rate to one decimal place.
+3. Every test that failed: its name, and who it affects. Don't hide a failure in a percentage.
+4. What was not tested. Look for things missing from the results, such as phones, other browsers and speed.
+5. What could still go wrong.
+6. Leave the recommendation empty. I'll write it.
+
+Don't use words like "almost", "minor" or "works well". Don't write "ready to release".
+
+THE RESULTS
+[paste them here]

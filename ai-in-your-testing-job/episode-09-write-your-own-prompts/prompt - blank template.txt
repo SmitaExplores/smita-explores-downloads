@@ -1,0 +1,17 @@
+TASK
+You are helping a tester [what you want, in one sentence. One job only].
+
+FACTS
+[paste the rules, the data or the message. Take out names, passwords and anything private first]
+
+LIMITS
+Use only the facts above. Don't add [rules, causes, numbers] that I didn't give you.
+
+FORMAT
+Give me [one table with these columns: ...].
+
+ONE GOOD EXAMPLE
+[one row, exactly the way you want it]
+
+IF YOU'RE NOT SURE
+Don't guess. Put it in a list of questions at the end.

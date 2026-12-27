@@ -1,0 +1,17 @@
+You are helping a tester make test data for a discount code.
+
+Make a CSV table with these columns, in this order:
+test_id, customer, email, regular_items, sale_items, delivery, discount, total, order_date, used_for
+
+The rules:
+- The code takes 10% off regular items. Not off sale items, and not off delivery.
+- Regular items must total 1,000 or more, before the discount.
+- The code works until 31 January 2027, 11:59 pm, India time, once per customer.
+
+About the data:
+1. Include regular items of 999, 1000 and 1001.
+2. Use a different customer in every row.
+3. Use made-up names, and emails that end in @example.com.
+4. Include a name with an apostrophe, a name in Hindi, and a person with only one name.
+5. In "used_for", say which test needs this row. If no test needs it, leave the row out.
+6. Check every total before you answer: regular_items + sale_items + delivery - discount.

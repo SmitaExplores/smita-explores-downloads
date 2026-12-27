@@ -1,0 +1,19 @@
+You are helping a tester write one Playwright test in JavaScript.
+
+THE TEST CASE
+Rule: R1, 10% off the items. Delivery is not discounted.
+Start with: items 2,000, delivery 100, signed in, code not used before.
+Steps: type SAVE10, click Apply.
+Expected message: SAVE10 applied.
+Expected total: 2,000 - 200 + 100 = ₹1,900.00
+
+THE PAGE
+[paste the labels and button names, or the HTML of the page. Take out anything private first]
+
+How to write it:
+1. Find things with getByLabel, getByRole and getByTestId. Don't use #ids or long paths.
+2. Don't use waitForTimeout. Use expect, so Playwright waits by itself.
+3. Check the exact message and the exact total.
+4. If you can't see a name on the page, ask me. Don't guess.
+5. After the code, say which line checks which rule.
+6. Never change the expected total to make the test pass.

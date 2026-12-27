@@ -8,6 +8,15 @@ Free downloads from the [Smita Explores](https://www.youtube.com/@SmitaExplores)
 | AI Concepts for Testers 1 | AI Made Up a Delivery Date. Here's How | [AI feature worksheet, next-word script and chatbot tests](ai-concepts/episode-01-next-word) |
 | Salesforce Testing with AI 1 | Every Test Passed. Then the Leads Stopped | [Test planner and sample import file](salesforce/episode-01-what-is-different) |
 | Salesforce Testing with AI 2 | Delete One Customer, Lose 9 Records | [Delete test worksheet](salesforce/episode-02-objects-and-relationships) |
+| AI in Your Testing Job 1 | The Story Looked Fine. It Cost ₹50,000 | [Story questions worksheet, prompt and price check](ai-in-your-testing-job/episode-01-user-story-gaps) |
+| AI in Your Testing Job 2 | 30 AI Test Cases Passed. 3 Rules Untested | [Test cases worksheet, prompt, example tests and coverage check](ai-in-your-testing-job/episode-02-test-cases) |
+| AI in Your Testing Job 3 | Passed Monday, Failed Tuesday: Test Data | [Test data worksheet, prompt, example data and two checks](ai-in-your-testing-job/episode-03-test-data) |
+| AI in Your Testing Job 4 | 2 Hours Left, 24 Tests. Which Run First? | [Risk worksheet, prompt and script](ai-in-your-testing-job/episode-04-what-to-test-first) |
+| AI in Your Testing Job 5 | AI's Test Passed on a Broken Shop | [Practice shop with Playwright tests, review worksheet and prompt](ai-in-your-testing-job/episode-05-test-case-to-script) |
+| AI in Your Testing Job 6 | 7 Tests Didn't Pass. Only 3 Real Defects | [Failure log, prompt, real results and sorting script](ai-in-your-testing-job/episode-06-sort-failures) |
+| AI in Your Testing Job 7 | Write a Defect Nobody Can Send Back | [Defect template, worksheet, prompt and duplicate check](ai-in-your-testing-job/episode-07-clear-defect) |
+| AI in Your Testing Job 8 | 96% Passed. Would You Release It? | [Test summary worksheet, prompt, real results and script](ai-in-your-testing-job/episode-08-release-decision) |
+| AI in Your Testing Job 9 | Stop Copying Prompts. Write Your Own | [Prompt worksheet, template, example and scoring script](ai-in-your-testing-job/episode-09-write-your-own-prompts) |
 
 Looking for the Playwright code? It's in [playwright-ai-series](https://github.com/SmitaExplores/playwright-ai-series).
 
@@ -17,5 +26,6 @@ Choose **Code > Download ZIP**, then unzip it. For one file, open it and choose 
 
 - **Worksheets** are Excel files. Yellow cells are yours to fill in.
 - **Scripts** need [Python](https://www.python.org/downloads/) 3.9 or newer, and nothing else.
+- **The practice shop** (AI in Your Testing Job 5) needs [Node.js](https://nodejs.org/). Its README has the commands.
 
 The companies, orders and numbers are made up for teaching. Never put real customer data into an AI tool or a public file.
