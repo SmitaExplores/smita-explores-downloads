@@ -1,0 +1,18 @@
+Run these in Developer Console, Query Editor, as an admin, in a sandbox or a free practice org.
+Put your own IDs between the quotes.
+
+1. CAN THIS USER OPEN THIS RECORD? (one user, one record at a time)
+SELECT RecordId, HasReadAccess, HasEditAccess, HasDeleteAccess
+FROM UserRecordAccess
+WHERE UserId = 'PUT-USER-ID-HERE' AND RecordId = 'PUT-RECORD-ID-HERE'
+
+It answers for the record, not for each field. It doesn't include restriction rules.
+
+2. WHO HAS A MASTER KEY? (View All Data or Modify All Data, active users)
+SELECT Assignee.Name, PermissionSet.Label, PermissionSet.Profile.Name
+FROM PermissionSetAssignment
+WHERE Assignee.IsActive = true
+AND (PermissionSet.PermissionsViewAllData = true OR PermissionSet.PermissionsModifyAllData = true)
+ORDER BY Assignee.Name
+
+If the access comes from a profile, look at the Profile column.
