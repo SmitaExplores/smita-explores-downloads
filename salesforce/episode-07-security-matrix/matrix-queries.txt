@@ -1,0 +1,26 @@
+Run these in Developer Console, Query Editor, as an admin, in a sandbox or a free practice org.
+Put your own user ID between the quotes. Use one test user for each user type.
+These are based on Salesforce's own example queries. They have not been run in an org yet: try them in a sandbox first.
+
+1. WHAT CAN THIS USER DO WITH EACH OBJECT?
+SELECT SobjectType, Parent.Name, PermissionsRead, PermissionsCreate, PermissionsEdit,
+       PermissionsDelete, PermissionsModifyAllRecords
+FROM ObjectPermissions
+WHERE ParentId IN (SELECT PermissionSetId FROM PermissionSetAssignment WHERE AssigneeId = 'PUT-USER-ID-HERE')
+AND SobjectType IN ('Account', 'Contact', 'Opportunity', 'Case', 'Contract')
+
+One row for each profile or permission set that gives access. If any row says true, the answer is yes.
+Delete still follows the sharing rules. Modify All Records doesn't: that user can change and delete everybody's records.
+No row for an object means no access. For a profile, Parent.Name can look like a code. That is normal.
+Custom objects end in __c, for example Service_Plan__c.
+
+2. WHO GAVE THEM DELETE ON CONTACTS?
+SELECT PermissionSet.Name, PermissionSet.ProfileId, PermissionSetGroupId
+FROM PermissionSetAssignment
+WHERE AssigneeId = 'PUT-USER-ID-HERE'
+AND PermissionSetId IN (SELECT ParentId FROM ObjectPermissions WHERE SobjectType = 'Contact' AND PermissionsDelete = true)
+
+3. WHO SKIPS THE SHARING RULES FOR AN OBJECT?
+SELECT Parent.Name, Parent.ProfileId, PermissionsViewAllRecords, PermissionsModifyAllRecords
+FROM ObjectPermissions
+WHERE SobjectType = 'Contact' AND (PermissionsViewAllRecords = true OR PermissionsModifyAllRecords = true)
