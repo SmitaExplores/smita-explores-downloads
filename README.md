@@ -10,6 +10,7 @@ Free downloads from the [Smita Explores](https://www.youtube.com/@SmitaExplores)
 | Salesforce Testing with AI 2 | Delete One Customer, Lose 9 Records | [Delete test worksheet](salesforce/episode-02-objects-and-relationships) |
 | Salesforce Testing with AI 3 | 50 Test Leads in the Real Salesforce | [Sandbox and access worksheet, query and safety check script](salesforce/episode-03-sandboxes-and-access) |
 | Salesforce Testing with AI 4 | Your Test Data Is Too Perfect | [Test data file, worksheet, queries and script](salesforce/episode-04-practice-org-and-test-data) |
+| Salesforce Testing with AI 5 | The Rule That Never Said No | [Worksheet, rules, formula and queries](salesforce/episode-05-rules-formulas-and-record-types) |
 | AI in Your Testing Job 1 | The Story Looked Fine. It Cost ₹50,000 | [Story questions worksheet, prompt and price check](ai-in-your-testing-job/episode-01-user-story-gaps) |
 | AI in Your Testing Job 2 | 30 AI Test Cases Passed. 3 Rules Untested | [Test cases worksheet, prompt, example tests and coverage check](ai-in-your-testing-job/episode-02-test-cases) |
 | AI in Your Testing Job 3 | Passed Monday, Failed Tuesday: Test Data | [Test data worksheet, prompt, example data and two checks](ai-in-your-testing-job/episode-03-test-data) |

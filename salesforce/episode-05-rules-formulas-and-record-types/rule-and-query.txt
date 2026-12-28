@@ -1,0 +1,33 @@
+Change the field names to match your org. Practise in a sandbox or a free practice org.
+You need two custom fields on Opportunity: Discount (Percent) and Discount Reason (Text).
+
+VALIDATION RULE, WITH THE BUG (never stops anything)
+AND(
+  Discount__c > 20,
+  ISBLANK(Discount_Reason__c)
+)
+
+VALIDATION RULE, FIXED
+AND(
+  Discount__c > 0.20,
+  ISBLANK(Discount_Reason__c)
+)
+
+ONLY FOR HOME CUSTOMERS
+AND(
+  RecordType.DeveloperName = "Home",
+  Discount__c > 0.20,
+  ISBLANK(Discount_Reason__c)
+)
+
+ERROR MESSAGE
+Discounts above 20% need a reason. Please fill in Discount Reason.
+
+FORMULA FIELD: Final Price (Currency)
+Amount * (1 - Discount__c)
+
+QUERY: OLD RECORDS THAT BREAK THE NEW RULE (here the number is 20, not 0.20)
+SELECT COUNT() FROM Opportunity WHERE Discount__c > 20 AND Discount_Reason__c = null
+
+ONLY FOR HOME CUSTOMERS
+SELECT COUNT() FROM Opportunity WHERE RecordType.DeveloperName = 'Home' AND Discount__c > 20 AND Discount_Reason__c = null
