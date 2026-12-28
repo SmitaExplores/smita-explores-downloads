@@ -1,0 +1,7 @@
+1. How many of my test leads loaded? (the file from the video: 17)
+SELECT COUNT() FROM Lead WHERE Company LIKE 'QA1 %'
+
+2. Which ones are they? Check the list before you delete anything.
+SELECT Id, FirstName, LastName, Company FROM Lead WHERE Company LIKE 'QA1 %' ORDER BY LastName
+
+3. After the clean up, run number 1 again. It should be 0.
