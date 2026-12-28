@@ -8,6 +8,7 @@ Free downloads from the [Smita Explores](https://www.youtube.com/@SmitaExplores)
 | AI Concepts for Testers 1 | AI Made Up a Delivery Date. Here's How | [AI feature worksheet, next-word script and chatbot tests](ai-concepts/episode-01-next-word) |
 | Salesforce Testing with AI 1 | Every Test Passed. Then the Leads Stopped | [Test planner and sample import file](salesforce/episode-01-what-is-different) |
 | Salesforce Testing with AI 2 | Delete One Customer, Lose 9 Records | [Delete test worksheet](salesforce/episode-02-objects-and-relationships) |
+| Salesforce Testing with AI 3 | 50 Test Leads in the Real Salesforce | [Sandbox and access worksheet, query and safety check script](salesforce/episode-03-sandboxes-and-access) |
 | AI in Your Testing Job 1 | The Story Looked Fine. It Cost ₹50,000 | [Story questions worksheet, prompt and price check](ai-in-your-testing-job/episode-01-user-story-gaps) |
 | AI in Your Testing Job 2 | 30 AI Test Cases Passed. 3 Rules Untested | [Test cases worksheet, prompt, example tests and coverage check](ai-in-your-testing-job/episode-02-test-cases) |
 | AI in Your Testing Job 3 | Passed Monday, Failed Tuesday: Test Data | [Test data worksheet, prompt, example data and two checks](ai-in-your-testing-job/episode-03-test-data) |

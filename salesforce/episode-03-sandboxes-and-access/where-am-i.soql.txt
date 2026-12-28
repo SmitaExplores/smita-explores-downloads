@@ -1,0 +1,5 @@
+Am I in a sandbox?
+Run this in Developer Console, Query Editor.
+true = sandbox. false = stop and check: it may be production (a free practice org also says false).
+
+SELECT Name, IsSandbox FROM Organization
