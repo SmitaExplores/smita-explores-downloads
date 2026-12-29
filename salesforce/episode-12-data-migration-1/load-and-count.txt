@@ -1,0 +1,30 @@
+The sample files and queries have not been loaded or run in an org yet. Use a sandbox or a free Developer org, never production.
+All people and companies in the files are made up.
+
+BEFORE YOU LOAD
+Create two text fields, and tick "External ID" and "Unique" for both:
+  Account: Old_Company_Number__c
+  Contact: Old_Contact_Number__c
+Check that no flow sends emails to new contacts.
+
+LOAD (Data Loader)
+1. Upsert 1-accounts.csv into Account, using Old_Company_Number__c
+2. Upsert 2-contacts.csv into Contact, using Old_Contact_Number__c.
+   Map the last column to the account, through its old company number.
+Expected: 3 accounts successful. 4 contacts successful, 1 failed. Open the error file and find out why.
+
+COUNT THE LOST LINKS (contacts that came from the old system and have no account)
+SELECT COUNT()
+FROM Contact
+WHERE Old_Contact_Number__c != null AND AccountId = null
+
+SEE WHO THEY ARE
+SELECT Id, Name, Old_Contact_Number__c
+FROM Contact
+WHERE Old_Contact_Number__c != null AND AccountId = null
+ORDER BY Old_Contact_Number__c
+LIMIT 200
+
+ORIGINAL DATES AND OLD OWNERS
+Setup, User Interface: "Set Audit Fields upon Record Creation" and "Update Records with Inactive Owners".
+The person who loads the data also needs these permissions. Dates can only be set while the record is being created.
