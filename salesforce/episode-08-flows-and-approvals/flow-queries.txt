@@ -1,0 +1,23 @@
+Run these in Developer Console, Query Editor, as an admin, in a sandbox or a free practice org.
+They have not been run in an org yet: try them in a sandbox first.
+
+1. WHICH ACTIVE FLOWS RUN WHEN A RECORD IS SAVED?
+SELECT Label, TriggerObjectOrEventLabel, TriggerType, RecordTriggerType
+FROM FlowDefinitionView
+WHERE IsActive = true
+AND TriggerType IN ('RecordBeforeSave', 'RecordAfterSave')
+
+This lists flows only. Apex triggers, validation rules and older automation can also run on the same save.
+
+2. WHICH TASKS DID MY TEST CREATE TODAY? (count them: two tasks after one win is a bug)
+SELECT Id, Subject, WhatId, CreatedDate, CreatedBy.Name
+FROM Task
+WHERE WhatId = 'PUT-OPPORTUNITY-ID-HERE' AND CreatedDate = TODAY
+ORDER BY CreatedDate
+
+3. WHO IS HOLDING UP AN APPROVAL? (classic approval processes)
+SELECT ProcessInstance.TargetObjectId, ProcessInstance.Status, Actor.Name, CreatedDate
+FROM ProcessInstanceWorkitem
+WHERE ProcessInstance.TargetObjectId = 'PUT-RECORD-ID-HERE'
+
+STEPS THAT RUN LATER: Setup, Time-Based Automations.
