@@ -1,0 +1,28 @@
+These queries have not been run in an org yet. Try them in a sandbox first.
+Old_Order__c, Amount__c, Order_Date__c and Old_Order_Number__c are made-up names: use your own.
+
+COUNT AND TOTAL, FOR EACH YEAR
+SELECT CALENDAR_YEAR(Order_Date__c), COUNT(Id), SUM(Amount__c)
+FROM Old_Order__c
+GROUP BY CALENDAR_YEAR(Order_Date__c)
+
+LOOK CLOSER: ONE YEAR, FOR EACH MONTH
+SELECT CALENDAR_MONTH(Order_Date__c), COUNT(Id), SUM(Amount__c)
+FROM Old_Order__c
+WHERE CALENDAR_YEAR(Order_Date__c) = 2026
+GROUP BY CALENDAR_MONTH(Order_Date__c)
+
+SAMPLE: THE BIGGEST TEN
+SELECT Old_Order_Number__c, Amount__c, Order_Date__c
+FROM Old_Order__c
+ORDER BY Amount__c DESC NULLS LAST
+LIMIT 10
+
+SAMPLE: THE OLDEST TEN
+SELECT Old_Order_Number__c, Amount__c, Order_Date__c
+FROM Old_Order__c
+WHERE Order_Date__c != null
+ORDER BY Order_Date__c
+LIMIT 10
+
+If a query on a very large object is too slow, use a report, or do one year at a time.
