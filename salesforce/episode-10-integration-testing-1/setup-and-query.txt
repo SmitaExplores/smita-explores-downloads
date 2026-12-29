@@ -1,0 +1,26 @@
+Use a sandbox or a free practice org, never production.
+The requests and the query have not been run in an org yet: try them in a sandbox first.
+
+WHAT TO CREATE FIRST (ask your admin)
+Object: Web Order (Web_Order__c)
+Fields: Web Order Number (Web_Order_Number__c), Text 20, tick External ID and Unique
+        Amount (Amount__c), Currency 16, 2, tick Required
+        Order Date (Order_Date__c), Date
+Give your test user access to the object and to all three fields.
+
+FIND THE DOUBLES (Developer Console, Query Editor)
+SELECT Web_Order_Number__c, COUNT(Id)
+FROM Web_Order__c
+GROUP BY Web_Order_Number__c
+HAVING COUNT(Id) > 1
+
+No rows: no doubles. Orders with an empty number are shown together as one group: check those too.
+On a very large object the query can be too slow or reach a limit. Add a date, for example:
+WHERE CreatedDate = TODAY   (put this line before GROUP BY)
+
+THE REQUESTS
+Import web-orders.postman_collection.json into Postman. Set baseUrl to your sandbox address.
+Ask your admin how to get an access token. A token is a key to your Salesforce: never share it, paste it into an AI tool or show it on screen.
+
+HOW MANY REQUESTS WERE USED TODAY?
+Setup, System Overview, API Usage.

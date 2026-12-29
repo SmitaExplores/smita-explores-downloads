@@ -1,0 +1,115 @@
+{
+  "info": {
+    "name": "Smita Explores - Salesforce web orders (sandbox only)",
+    "description": "Set baseUrl to your sandbox address. Keep the token in your own Postman environment as a secret, and never share it or save it in this file.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://YOUR-SANDBOX.sandbox.my.salesforce.com"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Create an order (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"Web_Order_Number__c\": \"W-1001\",\n  \"Amount__c\": 1250.0,\n  \"Order_Date__c\": \"2027-06-08\"\n}"
+        },
+        "url": "{{baseUrl}}/services/data/v68.0/sobjects/Web_Order__c/",
+        "description": "Expect: 201. Send it twice: with a normal field you get two records. If the field is unique, the second one is refused."
+      }
+    },
+    {
+      "name": "2. Create or update with the external ID (PATCH)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"Amount__c\": 1250.0,\n  \"Order_Date__c\": \"2027-06-08\"\n}"
+        },
+        "url": "{{baseUrl}}/services/data/v68.0/sobjects/Web_Order__c/Web_Order_Number__c/W-1001",
+        "description": "Expect: 201 if W-1001 is new, 200 if it is already there. Still one record."
+      }
+    },
+    {
+      "name": "3. Same order, new amount (PATCH)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"Amount__c\": 1200.0,\n  \"Order_Date__c\": \"2027-06-08\"\n}"
+        },
+        "url": "{{baseUrl}}/services/data/v68.0/sobjects/Web_Order__c/Web_Order_Number__c/W-1001",
+        "description": "Expect: 200. One record, with the new amount."
+      }
+    },
+    {
+      "name": "4. A field that doesn't exist (PATCH)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"Amont__c\": 1250.0\n}"
+        },
+        "url": "{{baseUrl}}/services/data/v68.0/sobjects/Web_Order__c/Web_Order_Number__c/W-1001",
+        "description": "Expect: 400, and nothing is changed."
+      }
+    },
+    {
+      "name": "5. Read the order back (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/services/data/v68.0/sobjects/Web_Order__c/Web_Order_Number__c/W-1001",
+        "description": "Expect: 200. Compare every field with what you sent."
+      }
+    },
+    {
+      "name": "6. How many requests are left today? (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/services/data/v68.0/limits/",
+        "description": "Expect: 200. Look for DailyApiRequests: Max and Remaining."
+      }
+    }
+  ]
+}

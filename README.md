@@ -15,6 +15,7 @@ Free downloads from the [Smita Explores](https://www.youtube.com/@SmitaExplores)
 | Salesforce Testing with AI 7 | The Matrix Said No, Salesforce Said Yes | [Security matrix worksheet and queries](salesforce/episode-07-security-matrix) |
 | Salesforce Testing with AI 8 | 1 Deal Won, 4 Welcome Emails | [Flows and approvals worksheet and queries](salesforce/episode-08-flows-and-approvals) |
 | Salesforce Testing with AI 9 | 100% Covered, 0 Checked: Reading Apex Tests | [Apex test review worksheet, code examples and queries](salesforce/episode-09-reading-apex-tests) |
+| Salesforce Testing with AI 10 | 1 Click, 2 Sofas: How to Test an API | [Integration test worksheet, sample requests and query](salesforce/episode-10-integration-testing-1) |
 | AI in Your Testing Job 1 | The Story Looked Fine. It Cost ₹50,000 | [Story questions worksheet, prompt and price check](ai-in-your-testing-job/episode-01-user-story-gaps) |
 | AI in Your Testing Job 2 | 30 AI Test Cases Passed. 3 Rules Untested | [Test cases worksheet, prompt, example tests and coverage check](ai-in-your-testing-job/episode-02-test-cases) |
 | AI in Your Testing Job 3 | Passed Monday, Failed Tuesday: Test Data | [Test data worksheet, prompt, example data and two checks](ai-in-your-testing-job/episode-03-test-data) |
