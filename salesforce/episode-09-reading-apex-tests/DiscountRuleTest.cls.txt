@@ -1,0 +1,52 @@
+// Try this in a sandbox or a free practice org, never in production. It has not been run in an org yet.
+@IsTest
+private class DiscountRuleTest {
+
+    // Green, and it runs every line. It checks nothing.
+    @IsTest
+    static void testDiscount() {
+        DiscountRule.approvals(10);
+        DiscountRule.approvals(25);
+        DiscountRule.approvals(45);
+    }
+
+    // Still green: the answer is wrong, but it isn't empty.
+    @IsTest
+    static void testNotEmpty() {
+        Assert.isNotNull(DiscountRule.approvals(20));
+    }
+
+    // Red until the bug is fixed: expected 0, actual 1.
+    @IsTest
+    static void atTwentyPercentNobodyApproves() {
+        Assert.areEqual(0, DiscountRule.approvals(20), 'At 20% nobody approves');
+    }
+
+    @IsTest
+    static void aboveTwentyTheManagerApproves() {
+        Assert.areEqual(1, DiscountRule.approvals(21), 'At 21% the manager approves');
+        Assert.areEqual(1, DiscountRule.approvals(40), 'At 40% only the manager approves');
+    }
+
+    @IsTest
+    static void aboveFortyTheDirectorApprovesToo() {
+        Assert.areEqual(2, DiscountRule.approvals(41), 'At 41% the manager and the director approve');
+    }
+}
+
+/* THE QUIZ: a test that expects something to be blocked.
+
+   Weak: green with the rule on, and green with the rule off.
+       try {
+           insert new Lead(LastName = 'Test', Company = 'Test Company');
+       } catch (DmlException e) {
+       }
+
+   Better: red when nothing is blocked.
+       try {
+           insert new Lead(LastName = 'Test', Company = 'Test Company');
+           Assert.fail('A lead without a phone number was saved');
+       } catch (DmlException e) {
+           Assert.isTrue(e.getMessage().contains('PUT YOUR ERROR MESSAGE HERE'), e.getMessage());
+       }
+*/

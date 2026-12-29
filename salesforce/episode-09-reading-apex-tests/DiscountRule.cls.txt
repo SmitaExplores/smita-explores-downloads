@@ -1,0 +1,13 @@
+// Try this in a sandbox or a free practice org, never in production. It has not been run in an org yet.
+// The rule: more than 20% needs the manager. More than 40% needs the director too.
+public class DiscountRule {
+    public static Integer approvals(Decimal discount) {
+        if (discount > 40) {
+            return 2;
+        }
+        if (discount >= 20) {   // THE BUG: the rule says more than 20, so this should be: discount > 20
+            return 1;
+        }
+        return 0;
+    }
+}

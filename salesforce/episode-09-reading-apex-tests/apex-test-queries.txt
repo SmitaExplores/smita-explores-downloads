@@ -1,0 +1,17 @@
+Run these in Developer Console, Query Editor, in a sandbox.
+They have not been run in an org yet: try them in a sandbox first.
+
+1. HOW MUCH OF EACH CLASS DO THE TESTS RUN? (tick "Use Tooling API" first; the query is based on Salesforce's own guide)
+SELECT ApexClassOrTrigger.Name, NumLinesCovered, NumLinesUncovered
+FROM ApexCodeCoverageAggregate
+
+Lines that count = covered + uncovered. Put both numbers in sheet 3 of the worksheet.
+
+2. WHICH TESTS FAILED, AND WHY? (untick "Use Tooling API")
+SELECT ApexClass.Name, MethodName, Outcome, Message, TestTimestamp
+FROM ApexTestResult
+WHERE Outcome != 'Pass'
+ORDER BY TestTimestamp DESC
+
+RUN TESTS WITHOUT CODE: Setup, Application Test Execution, Select Tests, choose the class, Run.
+OLD RESULTS: the same page, View Test History. Results are kept for 30 days.
