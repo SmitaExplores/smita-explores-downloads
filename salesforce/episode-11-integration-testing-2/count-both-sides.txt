@@ -1,0 +1,18 @@
+Run this in Developer Console, Query Editor, in a sandbox first. It has not been run in an org yet.
+Web_Order__c and Amount__c are made-up names: use your own object and field.
+
+COUNT BOTH SIDES: orders and total amount for each day, in your own time zone
+SELECT DAY_ONLY(convertTimezone(CreatedDate)), COUNT(Id), SUM(Amount__c)
+FROM Web_Order__c
+WHERE CreatedDate = LAST_N_DAYS:7
+GROUP BY DAY_ONLY(convertTimezone(CreatedDate))
+ORDER BY DAY_ONLY(convertTimezone(CreatedDate))
+
+Ask the other team for the same two numbers for each day, in the same time zone. Put both in sheet 4 of the worksheet.
+A day with no orders has no row at all: write 0.
+LAST_N_DAYS:7 starts seven days ago and includes today. Today is not finished, so don't compare it.
+
+WHERE TO LOOK IN SETUP (names can differ a little in your org)
+Outbound messages that are waiting or failed: Setup, Outbound Messages, View Message Delivery Status
+Bulk jobs: Setup, Bulk Data Load Jobs
+Addresses that Salesforce calls: Setup, Named Credentials
