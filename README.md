@@ -20,6 +20,7 @@ Free downloads from the [Smita Explores](https://www.youtube.com/@SmitaExplores)
 | Salesforce Testing with AI 12 | 0 Errors, 1,200 Lost Links: Migration | [Migration mapping worksheet, sample files and queries](salesforce/episode-12-data-migration-1) |
 | Salesforce Testing with AI 13 | Count Perfect, 171,000 Missing | [Migration proof worksheet and queries](salesforce/episode-13-data-migration-2) |
 | Salesforce Testing with AI 14 | 300 Automated Tests, 0 Runs. Why? | [Automation planning worksheet](salesforce/episode-14-automation-plan) |
+| Salesforce Testing with AI 15 | Green Monday, Red Tuesday: Playwright | [Playwright tests, practice page and worksheet](salesforce/episode-15-playwright-on-salesforce) |
 | AI in Your Testing Job 1 | The Story Looked Fine. It Cost ₹50,000 | [Story questions worksheet, prompt and price check](ai-in-your-testing-job/episode-01-user-story-gaps) |
 | AI in Your Testing Job 2 | 30 AI Test Cases Passed. 3 Rules Untested | [Test cases worksheet, prompt, example tests and coverage check](ai-in-your-testing-job/episode-02-test-cases) |
 | AI in Your Testing Job 3 | Passed Monday, Failed Tuesday: Test Data | [Test data worksheet, prompt, example data and two checks](ai-in-your-testing-job/episode-03-test-data) |
